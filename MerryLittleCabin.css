@@ -1,0 +1,131 @@
+
+/* The overlay (background) */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+/* Show the modal */
+.modal-overlay.show {
+  display: block;
+  z-index: 1;
+}
+
+/* The modal box
+.modal-box {
+  background: white;
+  width: 90vw;
+  height: 80vh;
+  margin: 5vh 5vw;;
+  padding: 0px;
+  border-radius: 0px;
+  position: relative;
+  z-index: 2;
+} */
+
+/* Close button */
+.modal-close {
+  position: relative;
+  float: right;
+  /* top: 3vh;
+  right: 10vw; */
+  padding: 0.5vh 1vw;
+  font-size: 8vh;
+  color:white;
+  border: none;
+  background: red;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* Modal content (image) */
+.modal-content {
+  position: absolute;
+  width: 90vw;
+  height: 80vh;
+  margin: 5vh 5vw;
+  /* max-width: 100%;
+  max-height: 100%; */
+  border-radius: 0px;
+  overflow: hidden;
+  animation: zoomIn 0.5s;
+  /* background-color: white; */
+}
+
+body {
+    background-image: url('Backgrounds/MacBook_Pro_14_Background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    max-height: 100vh;
+}
+
+svg.tree {
+
+    width: 90vw;
+    height: 90vh;
+    box-sizing: border-box;
+}
+
+/* The Modal (background) */
+.intro-modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 38vw; /* Full width */
+  height: 5vh; /* Full height */
+  background-color: transparent; /* Fallback color */
+
+}
+
+/* Modal Content/Box */
+.intro-modal-content {
+  background-color: #fefefe;
+  margin: 2vh 2vw; /* 15% from the top and centered */
+  padding: 10px;
+  border: 1px solid #888;
+  border-radius: 25px;
+  width: 38vw; /* Could be more or less, depending on screen size */
+}
+
+/* The Close Button */
+.intro-modal-close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.intro-modal-close:hover,
+.intro-modal-close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+h3 {
+  font-size: 18px;
+  color: #044d32;
+  text-align: center;
+}
+
+.introColor{
+    color: #044d32;
+    text-align: center;
+    font-size: 16x;
+}
+
+p{
+    font-size:16px;
+}
+
+    
