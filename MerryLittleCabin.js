@@ -490,7 +490,7 @@ let year=today.getFullYear();
 let month=today.getMonth();
 let day=today.getDate();    
 function lightUp(){
-    if (today>=new Date("2026-12-13 00:00:00")){ 
+    if (today>=new Date("2026-12-01 00:00:00")){ 
         let day1=document.getElementById("day1");
         day1.addEventListener("click", openModal1);
         day1.style.fill = "#B91F1F";
