@@ -492,7 +492,7 @@ let year=today.getFullYear();
 let month=today.getMonth();
 let day=today.getDate();    
 function lightUp(){
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-13 00:00:00")){ 
         let day1=document.getElementById("day1");
         day1.addEventListener("click", openModal1);
         day1.addEventListener("click", (evt) => sound.play());
@@ -504,7 +504,7 @@ function lightUp(){
 
     }
 
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-14 00:00:00")){ 
         let day2=document.getElementById("day2");
         day2.addEventListener("click", openModal2);
         day2.addEventListener("click", (evt) => sound.play());
@@ -515,7 +515,7 @@ function lightUp(){
 
     }
 
-   if (today>=new Date("2026-12-01 00:00:00")){ 
+   if (today>=new Date("2026-12-15 00:00:00")){ 
         let day3=document.getElementById("day3");
         day3.addEventListener("click", openModal3);
         day3.addEventListener("click", (evt) => sound.play());
@@ -526,7 +526,7 @@ function lightUp(){
 
     }
 
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-16 00:00:00")){ 
         let day4=document.getElementById("day4");
         day4.addEventListener("click", openModal4);
         day4.addEventListener("click", (evt) => sound.play());
@@ -537,7 +537,7 @@ function lightUp(){
 
     }
 
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-17 00:00:00")){ 
         let day5=document.getElementById("day5");
         day5.addEventListener("click", openModal5);
         day5.addEventListener("click", (evt) => sound.play());
@@ -549,7 +549,7 @@ function lightUp(){
         // light5.removeAttribute("disabled");
     }
 
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-18 00:00:00")){ 
         let day6=document.getElementById("day6");
         day6.addEventListener("click", openModal6);
         day6.addEventListener("click", (evt) => sound.play());
@@ -559,7 +559,7 @@ function lightUp(){
         fifthGlow.setAttribute("filter","url(#filter5_di_113_26377)");
     }
 
-  if (today>=new Date("2026-12-01 00:00:00")){ 
+  if (today>=new Date("2026-12-19 00:00:00")){ 
         let day7=document.getElementById("day7");
         day7.addEventListener("click", openModal7);
         day7.addEventListener("click", (evt) => sound.play());
@@ -569,7 +569,7 @@ function lightUp(){
         fifthGlow.setAttribute("filter", "url(#filter6_di_113_26377)");
     }
 
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-20 00:00:00")){ 
         let day11=document.getElementById("day11");
         day11.addEventListener("click", openModal11);
         day11.addEventListener("click", (evt) => sound.play());
@@ -580,7 +580,7 @@ function lightUp(){
 
     }
 
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-21 00:00:00")){ 
         let day8=document.getElementById("day8");
         day8.addEventListener("click", openModal8);
         day8.addEventListener("click", (evt) => sound.play());
@@ -591,7 +591,7 @@ function lightUp(){
 
     }
 
-    if (today>=new Date("2026-12-01 00:00:00") ){ 
+    if (today>=new Date("2026-12-22 00:00:00") ){ 
         let day10=document.getElementById("day10");
         day10.addEventListener("click", openModal10);
         day10.addEventListener("click", (evt) => sound.play());
@@ -601,7 +601,7 @@ function lightUp(){
         fifthGlow.setAttribute("filter", "url(#filter9_di_113_26377)");
     }
 
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-23 00:00:00")){ 
         let day9=document.getElementById("day9");
         day9.addEventListener("click", openModal9);
         day9.addEventListener("click", (evt) => sound.play());
@@ -611,7 +611,7 @@ function lightUp(){
         fifthGlow.setAttribute("filter", "url(#filter8_di_113_26377)");
     }
 
-    if (today>=new Date("2026-12-01 00:00:00")){ 
+    if (today>=new Date("2026-12-24 00:00:00")){ 
         let day12=document.getElementById("day12");
         day12.addEventListener("click", openModal12);
         day12.addEventListener("click", (evt) => sound.play());
@@ -621,7 +621,7 @@ function lightUp(){
         fifthGlow.setAttribute("filter", "url(#filter11_di_113_26377)");
     }
 
-        if (today>=new Date("2026-12-01 00:00:00")){ 
+        if (today>=new Date("2026-12-25 00:00:00")){ 
         let star=document.getElementById("star");
         star.addEventListener("click", openModal13);
         star.addEventListener("click", (evt) => sound.play());
