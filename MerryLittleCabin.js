@@ -22,6 +22,8 @@ document.body.addEventListener("click", function(event) {
 
 });
 
+let sound=new Audio("clicksound.wav");
+
 const modal1 = document.getElementById("modal1");
 const modal2 = document.getElementById("modal2");
 const modal3 = document.getElementById("modal3");
@@ -493,6 +495,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day1=document.getElementById("day1");
         day1.addEventListener("click", openModal1);
+        day1.addEventListener("click", (evt) => sound.play());
         day1.style.fill = "#B91F1F";
         day1.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow1");
@@ -504,6 +507,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day2=document.getElementById("day2");
         day2.addEventListener("click", openModal2);
+        day2.addEventListener("click", (evt) => sound.play());
         day2.style.fill = "#1FB92C";
         day2.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow2");
@@ -514,6 +518,7 @@ function lightUp(){
    if (today>=new Date("2026-12-01 00:00:00")){ 
         let day3=document.getElementById("day3");
         day3.addEventListener("click", openModal3);
+        day3.addEventListener("click", (evt) => sound.play());
         day3.style.fill = "#1116AB";
         day3.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow3");
@@ -524,6 +529,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day4=document.getElementById("day4");
         day4.addEventListener("click", openModal4);
+        day4.addEventListener("click", (evt) => sound.play());
         day4.style.fill = "#1116AB";
         day4.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow4");
@@ -534,6 +540,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day5=document.getElementById("day5");
         day5.addEventListener("click", openModal5);
+        day5.addEventListener("click", (evt) => sound.play());
         day5.style.fill = "#F47E07";
         day5.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow5");
@@ -545,6 +552,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day6=document.getElementById("day6");
         day6.addEventListener("click", openModal6);
+        day6.addEventListener("click", (evt) => sound.play());
         day6.style.fill = "#C9BD0F";
         day6.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow6");
@@ -554,6 +562,7 @@ function lightUp(){
   if (today>=new Date("2026-12-01 00:00:00")){ 
         let day7=document.getElementById("day7");
         day7.addEventListener("click", openModal7);
+        day7.addEventListener("click", (evt) => sound.play());
         day7.style.fill = "#1FB92C";
         day7.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow7");
@@ -563,6 +572,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day11=document.getElementById("day11");
         day11.addEventListener("click", openModal11);
+        day11.addEventListener("click", (evt) => sound.play());
         day11.style.fill = "#1116AB";
         day11.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow11");
@@ -573,6 +583,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day8=document.getElementById("day8");
         day8.addEventListener("click", openModal8);
+        day8.addEventListener("click", (evt) => sound.play());
         day8.style.fill = "#B91F1F";
         day8.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow8");
@@ -583,6 +594,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00") ){ 
         let day10=document.getElementById("day10");
         day10.addEventListener("click", openModal10);
+        day10.addEventListener("click", (evt) => sound.play());
         day10.style.fill = "#B91F1F";
         day10.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow10");
@@ -592,6 +604,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day9=document.getElementById("day9");
         day9.addEventListener("click", openModal9);
+        day9.addEventListener("click", (evt) => sound.play());
         day9.style.fill = "#1FB92C";
         day9.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow9");
@@ -601,6 +614,7 @@ function lightUp(){
     if (today>=new Date("2026-12-01 00:00:00")){ 
         let day12=document.getElementById("day12");
         day12.addEventListener("click", openModal12);
+        day12.addEventListener("click", (evt) => sound.play());
         day12.style.fill = "#F47E07";
         day12.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow12");
@@ -610,6 +624,7 @@ function lightUp(){
         if (today>=new Date("2026-12-01 00:00:00")){ 
         let star=document.getElementById("star");
         star.addEventListener("click", openModal13);
+        star.addEventListener("click", (evt) => sound.play());
         star.style.fill = "#DE9210";
         star.style.cursor = "pointer";
         let fifthGlow=document.getElementById("glow13");
