@@ -81,9 +81,9 @@ svg.tree {
   z-index: 1; /* Sit on top */
   left: 0;
   top: 0;
-  width: 38vw; /* Full width */
+  width: 75vw; /* Full width */
   height: 5vh; /* Full height */
-  padding: 2vh 31vw; /* Padding to center the content */
+  padding-left: 12vw;
   background-color: transparent; /* Fallback color */
 
 }
@@ -91,11 +91,11 @@ svg.tree {
 /* Modal Content/Box */
 .intro-modal-content {
   background-color: #fefefe;
-  margin: 2vh 2vw; /* 15% from the top and centered */
+  margin: auto; /* 15% from the top and centered */
   padding: 10px;
   border: 1px solid #888;
   border-radius: 25px;
-  width: 38vw; /* Could be more or less, depending on screen size */
+  width: 75vw; /* Could be more or less, depending on screen size */
 }
 
 /* The Close Button */
@@ -127,6 +127,7 @@ h3 {
 
 p{
     font-size:16px;
+    text-align: center;
 }
 
     
