@@ -83,6 +83,7 @@ svg.tree {
   top: 0;
   width: 38vw; /* Full width */
   height: 5vh; /* Full height */
+  padding: 2vh 31vw; /* Padding to center the content */
   background-color: transparent; /* Fallback color */
 
 }
