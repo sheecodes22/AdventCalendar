@@ -71,6 +71,7 @@ svg.tree {
 
     width: 90vw;
     height: 90vh;
+    padding-top: 10vh;
     box-sizing: border-box;
 }
 
