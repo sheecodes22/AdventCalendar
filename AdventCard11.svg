@@ -14,8 +14,8 @@
 <path d="M0 134.188V98.4004L133.166 0L180.87 0.537801L0 134.188Z" fill="#0F8A04"/>
 <path d="M0 45.068V29.2097L39.5298 0H60.991L0 45.068Z" fill="#F90505"/>
 <rect x="97.7031" y="108.639" width="610.688" height="363.341" rx="9" fill="#D9D9D9" stroke="#F80505"/>
-<text x="175" y="250" fill="black" font-size="20">Give back to your community.</text>
-<text x="175" y="270" fill="black" font-size="20">Donate to your local food bank or or sign up to volunteer.</text>
+<text x="175" y="250" fill="black" font-size="20">Give back.</text>
+<text x="175" y="270" fill="black" font-size="20">Donate to your local food bank or sign up to volunteer.</text>
 <a href="https://www.feedingamerica.org/find-your-local-foodbank" target="_blank">
     <text x="175" y="300" fill="green" font-size="18" text-decoration="underline solid #000000">Find your local food bank</text>
 </a>
