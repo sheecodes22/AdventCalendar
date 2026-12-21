@@ -17,5 +17,5 @@
 <text x="175" y="250" fill="black" font-size="20">Go see the decorated houses in your neighborhood.</text>
 <text x="175" y="290" fill="black" font-size="20">Some cities/neighborhoods may have published</text>
 <text x="175" y="315" fill="black" font-size="20">holiday light maps on Google Maps. Try Googling </text>
-<text x="175" y="340" fill="black" font-size="20">[Your city] Christmas lights map</text> 
+<text x="175" y="340" fill="black" font-size="20"><tspan font-style="italic">[Your city] Christmas lights map</tspan></text> 
 </svg>
